@@ -1,5 +1,7 @@
 # FACU AI HUB — reglas para trabajar acá
 
+> **Continuidad entre IA (obligatorio):** seguir `docs/PROTOCOLO-IA.md`. Carpeta oficial: `C:\Users\fcapello\work\proyectos\facu-ai-hub`. Rama de trabajo: `main`. Estado de traspaso: bloque «Continuidad» de `ESTADO.md` (leerlo al empezar, reescribirlo al terminar).
+
 Leer `README.md` primero. Es el registro central de la cartera, no un lugar para productos.
 
 ## Qué entra

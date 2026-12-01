@@ -1,5 +1,17 @@
 # ESTADO — FACU AI HUB
 
+## Continuidad (bloque de traspaso — se reescribe en cada sesión, ver `docs/PROTOCOLO-IA.md`)
+- Actualizado: 2026-11-30 · por: Claude Code (auditoría multi-IA)
+- Carpeta oficial: `C:\Users\fcapello\work\proyectos\facu-ai-hub`
+- Rama de trabajo: `main` · Commit base: `afbdbe8` (= `origin/main`) · Sin commitear: nada
+- Publicado: https://facundocapello-blip.github.io/facu-ai-hub/ · commit desplegado `afbdbe8` · HTTP 200 verificado 2026-11-30
+- Estable / rollback: tag `estable-20261130` (`afbdbe8`)
+- En curso: nadie
+- Próxima tarea recomendada: Revisar los PRs en borrador #2, #3, #4 y la rama `audit/version-index-2026-10-24` (ba3f309, 23/11).
+- Ramas remotas abiertas: `audit/version-index-2026-10-24`, `facu-dev/initial-smoke-test`, `staging-v51-dist`, `staging/v5.1-issue-1`, `staging/v5.2-master-registry`
+- Ramas archivadas el 2026-11-30 (tag `archivo/<rama>`): ninguna.
+- Decisiones cerradas (no revertir): Solo entra el Hub; un producto con vida propia va a su propio repo. Es el único gestor de proyectos.
+
 Actualizado: 2026-11-04
 
 ## Publicado
